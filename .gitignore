@@ -2,3 +2,5 @@ build/
 lib/
 .vscode/
 SnakeGame
+highscore.txt
+config.txt

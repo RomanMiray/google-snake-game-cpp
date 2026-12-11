@@ -18,12 +18,18 @@ public:
     void update(double delta_time);
     void process_events();
 
+private:
+
     bool finish_game();
     void start_game();
 
-private:
-
     void render_game_over();
+
+    void load_best_score();
+    void save_best_score();
+
+    int score;
+    int best_score;
 
     float upper_panel_gap = 70.0f;
     float outer_bound_gap = 30.0f;
@@ -36,6 +42,7 @@ private:
     std::unique_ptr<Snake> snake;
 
     SDL_Texture* game_over_image;
+    SDL_Texture* apple_score_texture;
 
     AppContext& context;
 };
